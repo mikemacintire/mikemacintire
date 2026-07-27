@@ -3,8 +3,9 @@
 I build software for work I've actually done.
 
 Before software I photographed real estate and moved inventory through online marketplaces.
-Most of what I build now came out of those jobs. I got tired of the same bottlenecks and
-started writing the tools I wanted. I run everything through
+Most of what I build now came out of those jobs, or out of the box truck I'm slowly
+converting in the driveway. I got tired of the same bottlenecks and started writing the
+tools I wanted. I run everything through
 [Fungibility LLC](https://fungibilityllc.com), which I started in 2021.
 
 Based in St. Augustine, Florida.
